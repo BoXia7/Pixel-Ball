@@ -1,6 +1,11 @@
-# 🔴 Pixel Ball - The First Self-Marketmaking Memecoin
+#  Pixel Ball - The First Self-Marketmaking Memecoin
 
 > **The token that grows as it moves** — Pixel Ball leverages creator fees to automatically fuel its own liquidity and growth engine on Solana.
+
+![image - 2026-03-29T222717 988](https://github.com/user-attachments/assets/d3c5ba3f-9560-46d9-a577-d43bb082e5a6)
+
+https://x.com/pixelballcoin
+
 
 ## Overview
 
